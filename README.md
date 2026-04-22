@@ -95,7 +95,10 @@ Teacher-posted notifications.
     ```
 2.  **Database Setup**:
     *   Create a database named `slms_db`.
-    *   Execute the SQL schema (provided in the database section above).
+    *   Execute the `database.sql` file provided in the root directory:
+        ```bash
+        mysql -u your_username -p slms_db < database.sql
+        ```
     *   Update `src/main/java/db/DBConnection.java` with your MySQL credentials.
 3.  **Build with Maven**:
     ```bash
